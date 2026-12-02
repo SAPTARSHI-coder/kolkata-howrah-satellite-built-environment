@@ -1,3 +1,12 @@
+<!-- BLIND-SAFE-RESEARCH-HEADER -->
+<p align="center">
+  <a href="https://orcid.org/0009-0009-7505-1973"><img src="https://img.shields.io/badge/ORCID-0009--0009--7505--1973-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <img src="https://img.shields.io/badge/Reproducibility-SEED%3D42-10b981?style=flat-square" alt="SEED=42" />
+  <a href="https://saptarshisadhu.in/research.html"><img src="https://img.shields.io/badge/Portfolio-Research_Archive-3b82f6?style=flat-square" alt="Research Archive" /></a> [![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.21203/rs.3.rs--11793536/v1-0ea5e9?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.21203/rs.3.rs-11793536/v1)
+</p>
+
+> **Manuscript Status**: *With handling editor at an international peer-reviewed journal.* (Target venue withheld during peer review.)
+
 # Coupling Satellite Remote Sensing and Ground-Based Monitoring: Built Environment Characteristics and Urban Air Quality across Kolkata and Howrah
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
