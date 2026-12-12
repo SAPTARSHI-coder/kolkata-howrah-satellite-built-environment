@@ -5,7 +5,7 @@
   <a href="https://saptarshisadhu.in/research.html"><img src="https://img.shields.io/badge/Portfolio-Research_Archive-3b82f6?style=flat-square" alt="Research Archive" /></a> [![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.21203/rs.3.rs--11793536/v1-0ea5e9?style=flat-square&logo=doi&logoColor=white)](https://doi.org/10.21203/rs.3.rs-11793536/v1)
 </p>
 
-> **Manuscript Status**: *With handling editor at an international peer-reviewed journal.* (Target venue withheld during peer review.)
+> **Manuscript Status**: *Under external peer review at an international peer-reviewed journal.* (Target venue withheld during peer review.)
 
 # Coupling Satellite Remote Sensing and Ground-Based Monitoring: Built Environment Characteristics and Urban Air Quality across Kolkata and Howrah
 
@@ -19,7 +19,7 @@ This repository contains the complete open-source reproducibility pipelines, qua
 > **Author:** Saptarshi Sadhu (Sole Author)  
 > **Affiliation:** School of Engineering and Technology, Adamas University, Kolkata 700126, West Bengal, India  
 > **Correspondence:** `saptarshi1.sadhu@stu.adamasuniversity.ac.in` | `saptarshisadhuofficial@gmail.com`  
-> **Target Journal:** *Building and Environment* (Elsevier, Q1, Impact Factor: 7.1, CiteScore: 12.8)
+> **Target Journal:** withheld during peer review (blind-safe).
 
 ---
 
@@ -129,8 +129,7 @@ If you utilize the datasets, buffer indices, or validation benchmarking code, pl
 @article{sadhu2026satellite,
   title={Coupling Satellite Remote Sensing and Ground-Based Monitoring: Built Environment Characteristics and Urban Air Quality across Kolkata and Howrah},
   author={Sadhu, Saptarshi},
-  journal={Building and Environment},
+  journal={Under review (venue withheld)},
   year={2026},
-  publisher={Elsevier}
 }
 ```
