@@ -12,7 +12,11 @@ from PIL import Image
 
 def generate_fig1c():
     base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-    crop_path = "/Users/saptarshisadhu/Desktop/5_PAPERS/02_Paper_2_Atmospheric_Environment/figures/gis_layers/google_maps_kolkata_crop.png"
+    # The basemap image is not in this repository. Set BASEMAP_CROP to its path to redraw the figure.
+    crop_path = os.environ.get(
+        "BASEMAP_CROP",
+        os.path.join(base_dir, "figures", "gis_layers", "google_maps_kolkata_crop.png"),
+    )
     out_path = os.path.join(base_dir, "figures", "fig1c_study_area_stations.png")
     
     if not os.path.exists(crop_path):

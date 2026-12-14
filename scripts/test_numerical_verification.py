@@ -100,9 +100,9 @@ def test_4_physical_and_cartographic_integrity():
     assert os.path.getsize(fig1c) > 500000, f"fig1c is unexpectedly small: {os.path.getsize(fig1c)} bytes"
     print("  -> Test 4 passed: Cartographic and physical parameters verified.")
 
-def test_5_atmenv_coordinate_and_distance_reconciliation():
-    """Test 5: Verify Table 1 coordinates match ATMENV and Fig 1c."""
-    print("Running Test 5: ATMENV coordinate & distance reconciliation...")
+def test_5_coordinate_and_distance_reconciliation():
+    """Test 5: Verify Table 1 coordinates match the companion paper and Fig 1c."""
+    print("Running Test 5: coordinate & distance reconciliation...")
     with open(TEX_PATH, "r") as f:
         tex = f.read()
 
@@ -123,7 +123,7 @@ def test_5_atmenv_coordinate_and_distance_reconciliation():
     assert "1.67\\,\\text{km}" in tex, "Jadavpur-Sarovar 1.67 km distance missing"
     assert "2.43\\,\\text{km}" in tex, "Padmapukur-Botanical 2.43 km distance missing"
     assert "2.76\\,\\text{km}" in tex, "Belur-RBU 2.76 km distance missing"
-    print("  -> Test 5 passed: ATMENV-aligned coordinates and separation distances verified.")
+    print("  -> Test 5 passed: companion-paper coordinates and separation distances verified.")
 
 if __name__ == "__main__":
     print("==================================================")
@@ -133,7 +133,7 @@ if __name__ == "__main__":
     test_2_table3_landsat_and_pm25_consistency()
     test_3_table4_lur_benchmarks()
     test_4_physical_and_cartographic_integrity()
-    test_5_atmenv_coordinate_and_distance_reconciliation()
+    test_5_coordinate_and_distance_reconciliation()
     print("==================================================")
     print("ALL 5 TESTS PASSED SUCCESSFULLY (5/5)")
     print("==================================================")
